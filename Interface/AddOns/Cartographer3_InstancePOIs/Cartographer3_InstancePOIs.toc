@@ -1,0 +1,14 @@
+## Interface: 20400
+## Title: Cartographer 3.0 |r[|cffeda55fInstance POIs|r]
+## Notes: Module which adds default POIs to instance maps
+## Author: ckknight
+## DefaultState: enabled
+## LoadOnDemand: 1
+## Dependencies: Cartographer3
+## OptionalDeps: LibBabble-Boss-3.0
+## X-Category: Map
+## X-eMail: ckknight AT gmail DOT com
+## X-Donate: PayPal:ckknight AT gmail DOT com
+## X-Name: Instance POIs
+
+InstancePOIs.xml

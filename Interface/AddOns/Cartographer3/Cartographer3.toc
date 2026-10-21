@@ -1,0 +1,38 @@
+## Interface: 20400
+## Notes: Addon to provide a much nicer map
+## Title: Cartographer 3.0 v0.9.1
+## Author: ckknight
+## DefaultState: enabled
+## LoadOnDemand: 0
+## SavedVariables: Cartographer3DB, Cartographer3_NewOverlaysDB
+## OptionalDeps: Ace3, LibGuildPositions-1.0, LibBabble-Zone-3.0, LibTourist-3.0, LibGuild-1.0, LibSimpleOptions-1.0
+## X-Category: Map
+## X-eMail: ckknight AT gmail DOT com
+## X-Website: http://wow.curseforge.com/projects/cartographer3/
+## X-Donate: PayPal:ckknight AT gmail DOT com
+## Version: 3.0 v0.9.1
+## Date: 2008-08-07T15:06:14Z
+## X-Timestamp: 1218121574
+
+embeds.xml
+
+Localization\load.xml
+
+Utils.lua
+Main.lua
+Constants.lua
+
+Options.lua
+
+InstanceData.lua
+OverlayData.lua
+TextureData.lua
+PlayerArrow.lua
+CorpsePOI.lua
+FlagPOIs.lua
+GroupMembers.lua
+GuildMembers.lua
+Landmarks.lua
+InstancePortalPOIs.lua
+
+modules.xml

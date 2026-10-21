@@ -1,0 +1,7 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+
+<!-- Module sind eigenstaendige LoadOnDemand-AddOns (Cartographer3_InstancePOIs,
+     Cartographer3_Notes, Cartographer3_Waypoints) und werden per LoadAddOn geladen. -->
+
+</Ui>

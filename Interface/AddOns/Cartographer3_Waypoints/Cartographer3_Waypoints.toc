@@ -1,0 +1,17 @@
+## Interface: 20400
+## Title: Cartographer 3.0 |r[|cffeda55fWaypoints|r]
+## Notes: Module which shows an arrow to direct you to a specified location
+## Author: ckknight
+## DefaultState: enabled
+## LoadOnDemand: 1
+## Dependencies: Cartographer3
+## X-Category: Map
+## X-eMail: ckknight AT gmail DOT com
+## X-Donate: PayPal:ckknight AT gmail DOT com
+## X-Name: Waypoints
+## X-Name-koKR: 위치 포인트
+## X-Name-deDE: Wegpunkte
+## X-Name-zhCN: 路径
+## X-Name-esES: Puntos de Ruta
+
+Waypoints.xml

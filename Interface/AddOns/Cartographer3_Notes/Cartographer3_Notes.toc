@@ -1,0 +1,13 @@
+## Interface: 20400
+## Title: Cartographer 3.0 |r[|cffeda55fNotes|r]
+## Notes: Module which allows you to put notes on the map
+## Author: ckknight
+## DefaultState: enabled
+## LoadOnDemand: 1
+## Dependencies: Cartographer3
+## X-Category: Map
+## X-eMail: ckknight AT gmail DOT com
+## X-Donate: PayPal:ckknight AT gmail DOT com
+## X-Name: Notes
+
+Notes.xml
