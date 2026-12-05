@@ -1,0 +1,15 @@
+------------------------------------------------------------------------
+r81 | elkano | 2010-07-05 07:01:38 +0000 (Mon, 05 Jul 2010) | 2 lines
+Changed paths:
+   M /trunk/FuBar_FactionsFu.lua
+   M /trunk/FuBar_FactionsFu.toc
+
+fixed posting to chat frame for 3.3.5
+also committing some stuff cherry picked from ElkFactions
+------------------------------------------------------------------------
+r80 | arrowmaster | 2008-11-19 17:14:45 +0000 (Wed, 19 Nov 2008) | 1 line
+Changed paths:
+   M /trunk/FuBar_FactionsFu.lua
+
+Use GetRealZoneText() instead of GetZoneText()
+------------------------------------------------------------------------

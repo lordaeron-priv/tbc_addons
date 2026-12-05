@@ -1,0 +1,7 @@
+------------------------------------------------------------------------
+r65605 | seerah | 2008-03-24 23:33:31 -0400 (Mon, 24 Mar 2008) | 1 line
+Changed paths:
+   M /trunk/FuBar_DurabilityFu/FuBar_DurabilityFu.toc
+
+FuBar_DurabilityFu: toc bumpage, per ck
+------------------------------------------------------------------------
