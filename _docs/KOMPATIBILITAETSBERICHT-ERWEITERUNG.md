@@ -77,11 +77,36 @@ Keine weiteren ungeschützten 3.x-Only-APIs.
 
 Tools: `_tools/fixhealbot.py`, `_tools/fixprat.py`, `_tools/fixlocale.py`, `_tools/locdiff.py`.
 
-## 6. CMaNGOS-spezifische Hinweise (unverändert aus der Analyse)
+## 6. CMaNGOS-Kompatibilität — was garantiert ist und was nicht
 
-- **DBM/BigWigs:** Timer feuern auf Combatlog-Events; ob die Boss-Skripte (ScriptDev2) auf diesem Core die erwarteten Casts/Zeiten produzieren, muss **live** geprüft werden — Empfehlung: zuerst Karazhan-Modul verifizieren.
-- **Omen/KLHThreatMeter:** schätzen Threat aus dem Combatlog nach Retail-Theorie — bei geändertem Aggro-Verhalten des Servers zeigen sie Theorie, nicht Server-Realität. Eher Diagnose- als Anpassungsproblem.
-- **AH-Scan (bereits dokumentiert):** Massenscan-Tempo ist Server-Timing, kein Addon-Fehler.
+**Grundsatz:** Addons laufen ausschließlich clientseitig (Interface 20400, Lua 5.1) und
+kennen den Server nicht. CMaNGOS hat kein serverseitiges Addon-System (kein Eluna o. ä.).
+
+**Statisch garantiert (dieser Bericht):** Alle Addons sind *ladefähig* und
+API-kompatibel — echte 2.4.3-Versionen, TOC `20400`, keine BOMs, keine
+ungeschützten post-2.4.3-APIs, Lua-AST/XML valide. Für die ~90 % der Sammlung,
+die rein clientseitig arbeitet (UI, Bags, Chat, Quests, Maps, Panels, Meter),
+entspricht das faktisch voller Kompatibilität.
+
+**Nur per Live-Test entscheidbar — server-gekoppelte Addons:**
+
+| Addon(s) | Server-Abhängigkeit | Live-Test |
+|---|---|---|
+| **DBM / BigWigs** | Timer feuern auf Combatlog-Events; ob die Boss-Skripte (ScriptDev2) auf diesem Core die erwarteten Casts/Zeiten produzieren, ist offen | Karazhan-Modul gegen einen Boss verifizieren, dann Rest |
+| **Omen / KLHThreatMeter** | Schätzen Threat aus dem Combatlog nach Retail-Theorie; bei geändertem Server-Aggro zeigen sie Theorie statt Server-Realität — Diagnose-, kein Anpassungsproblem | Threatwerte gegen Server-Verhalten abgleichen |
+| **GroupCalendar** | Raid-Planung synct per Chat-Kanal zwischen Clients | ≥2 Spieler gleichzeitig online nötig |
+| **Questie** (TBC-Port) | Quest-Datenbank stammt aus der Vanilla-Ära; Outland-Abdeckung ggf. lückenhaft | TBC-Quests auf Map prüfen; pfQuest als Alternative vorhanden |
+| **Auc-Advanced (AH-Scan)** | Massenscan-Tempo ist Server-Timing, kein Addon-Fehler | AH-Scan-Durchlauf beobachten |
+| **GearScoreLite** | Braucht funktionierende Inspect-Paket-Antworten des Servers | Inspect auf anderen Spieler |
+
+**DBM↔BigWigs-Interop (Nachfrage, kein Defekt):** Die Sync-Protokolle sind
+inkompatibel (DBM: `LVBM`/`DBM3<ModID>`-Präfixe, BigWigs: `BigWigs`/`BWVQ`/`BWVR`
+via AceComm-2.0) — kein Addon erkennt das andere. In gemischten Gruppen
+funktioniert die Kernfunktion trotzdem, weil beide ihre Timer **lokal** aus dem
+gemeinsamen Combatlog ableiten; verloren gehen nur Pull-/Break-Timer-Syncs,
+Versionschecks und Event-Relays außerhalb der Combatlog-Reichweite. Eine
+Pull-Timer-Bridge wäre als kleines Addon realisierbar, wurde aber bewusst
+nicht gebaut (Entscheidung offen).
 
 ## 7. Validierungs-Tools (`_tools/`)
 
