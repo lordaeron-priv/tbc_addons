@@ -1,0 +1,41 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+
+<Script file="Backup\enUS.lua"/>
+<Script file="Backup\koKR.lua"/>
+<Script file="Backup\zhTW.lua"/>
+<Script file="Backup\Backup.lua"/>
+
+<Script file="Note\enUS.lua"/>
+<Script file="Note\koKR.lua"/>
+<Script file="Note\zhTW.lua"/>
+<Script file="Note\Note.lua"/>
+
+<Script file="Panel\Panel.lua"/>
+
+<Script file="Info\enUS.lua"/>
+<Script file="Info\koKR.lua"/>
+<Script file="Info\zhTW.lua"/>
+<Script file="Info\Info.lua"/>
+
+<Script file="FriendList\enUS.lua"/>
+<Script file="FriendList\koKR.lua"/>
+<Script file="FriendList\zhTW.lua"/>
+<Script file="FriendList\FriendList.lua"/>
+
+<Script file="GuildList\enUS.lua"/>
+<Script file="GuildList\koKR.lua"/>
+<Script file="GuildList\zhTW.lua"/>
+<Script file="GuildList\GuildList.lua"/>
+
+<Script file="Sync\enUS.lua"/>
+<Script file="Sync\koKR.lua"/>
+<Script file="Sync\zhTW.lua"/>
+<Script file="Sync\Sync.lua"/>
+
+<Script file="Fu\enUS.lua"/>
+<Script file="Fu\koKR.lua"/>
+<Script file="Fu\zhTW.lua"/>
+<Script file="Fu\Fu.lua"/>
+
+</Ui>

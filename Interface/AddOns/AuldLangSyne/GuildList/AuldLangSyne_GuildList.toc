@@ -1,0 +1,19 @@
+## Interface: 20400
+## Title: AuldLangSyne |r[|cffeda55fGuildList|r]
+## Notes: Make your guild list all purdy, like.
+## Version: 2.0
+## Author: Kemayo
+## X-Website: http://kemayo.wowinterface.com
+## X-eMail: kemayo@gmail.com
+## X-RelSite-WoWI: 5320
+## X-WoWIPortal: kemayo
+## X-Category: Interface Enhancements
+## X-AuldLangSyne-DefaultState: 1
+## SavedVariables: AuldLangSyneGuildListDB
+## OptionalDeps: AuldLangSyne, AuldLangSyne_Info, AuldLangSyne_FriendList, Ace2, Deformat, FuBar, TabletLib, DewdropLib, LibGuild-1.0
+
+enUS.lua
+deDE.lua
+koKR.lua
+zhTW.lua
+GuildList.lua

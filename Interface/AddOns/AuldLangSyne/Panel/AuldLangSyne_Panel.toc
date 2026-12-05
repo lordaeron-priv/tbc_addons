@@ -1,0 +1,17 @@
+## Interface: 20400
+## Title: AuldLangSyne |r[|cffeda55fPanel|r]
+## Notes: Add a notes panel to the social frame
+## Version: 2.0
+## Author: Kemayo
+## X-Website: http://kemayo.wowinterface.com
+## X-eMail: kemayo@gmail.com
+## X-RelSite-WoWI: 5320
+## X-WoWIPortal: kemayo
+## X-Category: Interface Enhancements
+## X-AuldLangSyne-DefaultState: 0
+## OptionalDeps: AuldLangSyne, AuldLangSyne_Note, Ace2, Deformat, FuBar, TabletLib, DewdropLib
+## SavedVariables: AuldLangSyneNoteDB
+
+enUS.lua
+koKR.lua
+Panel.lua

@@ -1,0 +1,26 @@
+## Interface: 20400
+## Version: 2.4.1
+## X-Revision: $Rev: 654 $
+## X-Date: $Date: 2008-04-11 16:00:01 -0700 (Fri, 11 Apr 2008) $
+## Author: Gazmik Fizzwidget
+## X-Website: http://fizzwidget.com/feedomatic
+## X-Appcast: http://fizzwidget.com/notes/feedomatic/feed
+## Title: Fizzwidget Feed-O-Matic
+## Notes: Helps a Hunter keep his pets well fed (and the food in his inventory under control).
+## X-Category: Hunter
+## SavedVariables: GFW_FeedOMaticDB, FOM_AddedFoods, FOM_RemovedFoods, FOM_ObservedDiets, FOM_ObservedFamilies, FOM_BonusFoodsCache
+## SavedVariablesPerCharacter: FOM_Cooking
+## LoadManagers: AddonLoader
+## X-LoadOn-Class: Hunter
+
+GFWUtils.lua
+GFWTable.lua
+
+GFWOptions\Load.xml
+Dongle.lua
+
+localization.lua
+FeedOMatic_Emotes.lua
+FeedOMatic_Foods.lua
+FeedOMatic.lua
+FeedOMatic.xml

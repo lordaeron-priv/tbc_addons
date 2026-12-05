@@ -1,0 +1,23 @@
+## Interface: 20400
+## Title: Dailies Quest Tracker
+## Notes: Helps you keep tabs on your dailies. |cffff0000[DISCLAIMER]:|r  |cffAA0000Reputation and rewards are based on a level 70 character.|r
+## Author: Fritos
+## Version: 2.5.1
+## X-AceForum: 9356
+## OptionalDeps: Ace2, LibCrayon-3.0, DewdropLib, TabletLib, Deformat, LibQuixote-2.0, LibBabble-Zone-3.0, LibBabble-Faction-3.0, LibSink-2.0, FuBarPlugin-2.0
+## X-Embeds: Ace2, LibCrayon-3.0, DewdropLib, TabletLib, Deformat, LibQuixote-2.0, LibBabble-Zone-3.0, LibBabble-Faction-3.0, LibSink-2.0, FuBarPlugin-2.0
+## X-Category: Quest
+## SavedVariables: DailiesDB
+
+# Libraries
+embeds.xml
+
+# Locales
+Locales\enUS.lua
+Locales\zhCN.lua
+Locales\koKR.lua
+
+# Main
+DailiesTooltips.lua
+DailiesQuestTrackerList.lua
+DailiesQuestTracker.lua

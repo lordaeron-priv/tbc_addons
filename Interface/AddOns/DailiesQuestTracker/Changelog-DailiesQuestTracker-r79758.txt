@@ -1,0 +1,50 @@
+------------------------------------------------------------------------
+r79758 | Fritos | 2008-08-03 22:34:09 -0400 (Sun, 03 Aug 2008) | 2 lines
+Changed paths:
+   M /trunk/DailiesQuestTracker/DailiesQuestTracker.lua
+   M /trunk/DailiesQuestTracker/DailiesQuestTracker.toc
+
+DailiesQuestTracker:
+- Fixed coordinates for Horde quest giver
+------------------------------------------------------------------------
+r79537 | Fritos | 2008-07-30 19:09:02 -0400 (Wed, 30 Jul 2008) | 8 lines
+Changed paths:
+   D /trunk/DailiesQuestTracker/DailiesNews.lua
+   M /trunk/DailiesQuestTracker/DailiesQuestTracker.lua
+   M /trunk/DailiesQuestTracker/DailiesQuestTracker.toc
+   M /trunk/DailiesQuestTracker/DailiesQuestTrackerList.lua
+   A /trunk/DailiesQuestTracker/DailiesTooltips.lua
+   M /trunk/DailiesQuestTracker/Icons
+   D /trunk/DailiesQuestTracker/Icons/Filter.tga
+   D /trunk/DailiesQuestTracker/Icons/Max.tga
+   D /trunk/DailiesQuestTracker/Icons/Network.tga
+   A /trunk/DailiesQuestTracker/Icons/Paladin.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep
+   M /trunk/DailiesQuestTracker/Icons/Rep/Cenarion Expedition.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Honor Hold.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Keepers of Time.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Lower City.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Netherwing.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Ogri'la.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Sha'tari Skyguard.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Shattered Sun Offensive.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/The Consortium.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/The Sha'tar.tga
+   M /trunk/DailiesQuestTracker/Icons/Rep/Thrallmar.tga
+   A /trunk/DailiesQuestTracker/Icons/Rogue.tga
+   M /trunk/DailiesQuestTracker/Icons/SCT.tga
+   A /trunk/DailiesQuestTracker/Icons/TBC.tga
+   A /trunk/DailiesQuestTracker/Icons/WotLK.tga
+   M /trunk/DailiesQuestTracker/Locales/enUS.lua
+   M /trunk/DailiesQuestTracker/Locales/zhCN.lua
+   M /trunk/DailiesQuestTracker/embeds.xml
+
+DailiesQuestTracker:
+- Quest Giver Locations
+- Quest Waypoints
+- Money filtering 
+- User AceComm Delay
+- Quests Accepted tracking
+- Multiple Characters tracking
+- Time Formats
+------------------------------------------------------------------------

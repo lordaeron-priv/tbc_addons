@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+path = r"D:\01 Kevin\TBC Addons\Interface\AddOns\HealBot\Locale\HealBot_Localization.de.lua"
+txt = open(path, "rb").read().decode("utf-8", errors="replace")
+marker = "\n\t-- nachgetragene deDE-Keys"
+i = txt.find(marker)
+j = txt.rfind("\nend")
+assert i != -1 and j > i, (i, j)
+block = """
+	-- nachgetragene deDE-Keys
+	HB_OFFLINE	= "offline"
+	HB_ONLINE	= "online"
+	HB_TOOLTIP_OFFLINE	= "Offline"
+	HB_SPELL_PATTERN_RENEW	= "Not needed for de"
+	HB_SPELL_PATTERN_RENEW1	= "Not needed for de"
+	HEALBOT_AFFLICTION	= "Gebrechen"
+	HEALBOT_ARCANE	= "Arkan"
+	HEALBOT_ARMS	= "Waffen"
+	HEALBOT_ASSASSINATION	= "Meucheln"
+	HEALBOT_BALANCE	= "Balance"
+	HEALBOT_BEASTMASTERY	= "Tierherrschaft"
+	HEALBOT_COMBAT	= "Kampf"
+	HEALBOT_DEMONOLOGY	= "Dämonologie"
+	HEALBOT_DESTRUCTION	= "Zerstörung"
+	HEALBOT_DISCIPLINE	= "Disziplin"
+	HEALBOT_ELEMENTAL	= "Elementar"
+	HEALBOT_ENHANCEMENT	= "Verstärkung"
+	HEALBOT_FERAL	= "Wilder Kampf"
+	HEALBOT_FIRE	= "Feuer"
+	HEALBOT_FROST	= "Frost"
+	HEALBOT_FURY	= "Furor"
+	HEALBOT_HOLY	= "Heilig"
+	HEALBOT_MARKSMANSHIP	= "Treffsicherheit"
+	HEALBOT_PROTECTION	= "Schutz"
+	HEALBOT_RESTORATION	= "Wiederherstellung"
+	HEALBOT_RETRIBUTION	= "Vergeltung"
+	HEALBOT_SHADOW	= "Schatten"
+	HEALBOT_SUBTLETY	= "Täuschung"
+	HEALBOT_SURVIVAL	= "Überleben"
+	HEALBOT_DEBUFF_HOWLINGSCREECH	= "Heulendes Kreischen"
+	HEALBOT_DETECT_INV	= "Unsichtbarkeit entdecken"
+	HEALBOT_DISCONNECTED_TEXT	= "<DC>"
+	HEALBOT_HEALTH_FUNNEL	= "Lebenslinie"
+	HEALBOT_UNENDING_BREATH	= "Unendlicher Atem"
+	HEALBOT_VERSION	= "2.4.3.15"
+	HEALBOT_OPTIONS_BARALPHAEOR	= "Transparenz außerhalb der Reichweite"
+	HEALBOT_OPTIONS_HARDRESET	= "UI neu laden"
+	HEALBOT_OPTIONS_INFO	= "Info"
+	HEALBOT_OPTIONS_NEWDEBUFFTEXT	= "Neuer Debuff"
+	HEALBOT_OPTIONS_SHOWPDCTOOLTIP	= "Vordefinierte Kombis zeigen"
+	HEALBOT_OPTIONS_SHOWUNITBUFFTIME	= "Meine Buffs zeigen"
+	HEALBOT_OPTIONS_SOFTRESET	= "HB zurücksetzen"
+	HEALBOT_OPTIONS_TOOLTIPUPDATE	= "Laufend aktualisieren"
+	HEALBOT_OPTIONS_VISIBLERANGE	= "Leiste deaktivieren wenn Reichweite über 100 Meter"
+"""
+open(path, "wb").write((txt[:i] + block + txt[j:]).encode("utf-8"))
+raw = open(path, "rb").read()
+print("0x01-Bytes:", raw.count(b"\x01"))
+print(raw[-400:].decode("utf-8"))

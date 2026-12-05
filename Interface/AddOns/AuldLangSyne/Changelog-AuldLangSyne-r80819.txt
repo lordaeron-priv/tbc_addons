@@ -1,0 +1,8 @@
+------------------------------------------------------------------------
+r80819 | shefki | 2008-08-22 16:42:25 -0400 (Fri, 22 Aug 2008) | 2 lines
+Changed paths:
+   M /trunk/AuldLangSyne/FriendList/FriendList.lua
+
+AuldLangSyne_FriendList: Rip out the pre 2.4.3 compat code that is breaking thigns on WotLK and no longer needed.
+
+------------------------------------------------------------------------

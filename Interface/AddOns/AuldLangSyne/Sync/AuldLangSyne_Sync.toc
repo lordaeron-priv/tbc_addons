@@ -1,0 +1,19 @@
+## Interface: 20400
+## Title: AuldLangSyne |r[|cffeda55fSync|r]
+## Notes: Synchronize your friends list
+## Version: 2.0
+## Author: Kemayo
+## X-Website: http://kemayo.wowinterface.com
+## X-eMail: kemayo@gmail.com
+## X-RelSite-WoWI: 5320
+## X-WoWIPortal: kemayo
+## X-Category: Interface Enhancements
+## X-AuldLangSyne-DefaultState: 1
+## OptionalDeps: AuldLangSyne, Ace2, Deformat, FuBar, TabletLib, DewdropLib, LibFriends-1.0
+## SavedVariables: AuldLangSyneSyncDB
+
+enUS.lua
+deDE.lua
+koKR.lua
+zhTW.lua
+Sync.lua
