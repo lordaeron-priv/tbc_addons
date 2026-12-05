@@ -28,7 +28,7 @@
 |---|---|
 | legacy-wow.com (TBC-Client-Archive, direkte ZIP-Links) | ~54 ZIPs: OmniCC, Bagnon, Quartz, Gatherer+HUD+DB, Prat, sct/sctd, MSBT, XLoot, GearScoreLite, XPerl, Grid, Clique, Decursive, Omen, KLHThreatMeter, BigWigs, DBM (11 Module), AckisRecipeList, HealBot, Gladdy, ItemRack, Outfitter, MoveAnything, Chinchilla, Aloft, MobInfo2, PallyPower, PowerAuras, Capping, FishingBuddy, BankStack, oGlow, ACP, !BugGrabber, !Swatter, DrDamage, EQCompare, ATSW, FocusFrame, ElkBuffBars, DailiesQuestTracker, SellJunk, VendorValues, HuntersHelper, Bongos, AuldLangSyne, LightHeaded (+deDE_Data) |
 | GitHub | `shagu/pfQuest` (full-tbc), `Geigerkind/DPSMateTBC`, `Geigerkind/ModifiedPowerAurasTBC`, `Schaka/gladdy`, `laytya/CallOfElements`, `Minnona/AtlasLoot-Enhanced` (komplette Atlas/AtlasLoot/AtlasQuest-Suite), `Shadowed/DRData-1.0` (Gladdy-Lib) |
-| **Fehlgeschlagen** | **Questie** — legacy-wow liefert nur HTML-Fehlerseite (`!Questie.zip`-Dateiname); bewusst übersprungen |
+| GitHub (nachträglich) | **Questie** — TBC-Port aus `laytya/QuestieDev` Branch `QuestieTBC` (TOC: „standalone quest helper for WoW 2.4.3 (TBC)", Interface 20400, Babble-Libs mit deDE) |
 
 ## 3. Behobene Defekte
 
@@ -95,6 +95,6 @@ Tools: `_tools/fixhealbot.py`, `_tools/fixprat.py`, `_tools/fixlocale.py`, `_too
 
 ## 8. Offene Punkte
 
-- **Questie** erneut versuchen (andere Quelle, z. B. GitHub-Fork `Questie/Questie` TBC-Branch oder warmane-Archiv).
+- ~~Questie~~ — gelöst: `laytya/QuestieDev@QuestieTBC` (Interface 20400, 33 Lua-Dateien AST-sauber, keine post-2.4.3-APIs). Hinweis: Quest-Datenbank stammt aus der Vanilla-Ära — Outland-Quests ggf. lückenhaft, Live-Check nötig.
 - **Live-Test:** DBM-Karazhan auf dem eigenen Core; Threat-Meter-Divergenz beobachten.
 - `_incoming/` (ZIPs) und `_x/` (Extraktionen) sind Staging-Ordner und werden vor dem Commit entfernt.
